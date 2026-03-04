@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Commit Workflow"
+  short_description: "Standardize commit messages for this repo"
+  default_prompt: "Use $git-commit-workflow to prepare and validate my commit message for this repository."
